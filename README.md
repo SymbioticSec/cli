@@ -39,7 +39,10 @@ First download our CLI :
 ```bash
 |
       curl -sSL https://github.com/SymbioticSec/cli/releases/latest/download/install.sh | bash
-      echo 'export PATH="$HOME/.local/bin:$PATH"' >> $GITHUB_ENV
+      echo 'export PATH="$HOME/.local/bin:$PATH"' 
 ```
 
-Then you can launch in you pipeline scan commands as documented above. 
+Then you can launch in you pipeline scan commands as documented above.
+
+> [!TIP]
+> If you're are on Github, we advise you to use our dedicated Github Action
